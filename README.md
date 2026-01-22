@@ -6,7 +6,7 @@ This dataset contains 21 disease categories that can be used for target detectio
 
 Among them, there are 5594 images in the training set, 572 images in the validation set, and 553 images in the test set. Contains three annotation formats: coco/. txt/. xml, which can be used for experiments using relevant object detection algorithms through configuration files. The dataset is now shared through Baidu Cloud.
 
-The dataset address is: https://pan.baidu.com/s/15-CbgZAQSYsPm4vqnehoVg?pwd=1221
+The dataset address is: https://pan.baidu.com/s/1af6iB5kUSN_Xah_TU02-mQ?pwd=1221
 Extraction code: 1221
 
 And we also provide YOLOv11 code to validate the dataset.
